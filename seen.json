@@ -679,6 +679,7 @@
   "8288876",
   "8288879",
   "8293644",
+  "8293770",
   "8299649",
   "8299651",
   "8300616",
@@ -885,6 +886,7 @@
   "8384567",
   "8384780",
   "8384782",
+  "8386606",
   "8386610",
   "8387804",
   "8387820",
@@ -938,6 +940,7 @@
   "8417785",
   "8417797",
   "8419418",
+  "8420283",
   "8420599",
   "8421000",
   "8421091",
@@ -948,7 +951,8 @@
   "8421413",
   "8421434",
   "8421452",
-  "8429801"
+  "8429801",
+  "8430938"
  ],
  "greenhouse:cloudflare": [
   "5390243",
@@ -1544,6 +1548,7 @@
   "8411781",
   "8412125",
   "8412706",
+  "8413050",
   "8413294",
   "8414193",
   "8414208",
@@ -2047,6 +2052,7 @@
   "5443871008",
   "5443875008",
   "5443882008",
+  "5443897008",
   "5443900008",
   "5443997008",
   "5444002008",
@@ -2284,6 +2290,7 @@
   "5486780008",
   "5486907008",
   "5487188008",
+  "5487287008",
   "5489564008",
   "5489567008",
   "5489900008",
@@ -2303,8 +2310,11 @@
   "5491575008",
   "5491578008",
   "5492812008",
+  "5493884008",
   "5494120008",
-  "5494145008"
+  "5494145008",
+  "5496157008",
+  "5497045008"
  ],
  "greenhouse:scaleai": [
   "4282118005",
@@ -2483,7 +2493,9 @@
   "4757137005",
   "4757344005",
   "4757966005",
-  "4758383005"
+  "4758383005",
+  "4758824005",
+  "4759479005"
  ],
  "ashby:linear": [
   "069c4628-88d7-4e4d-b393-c996fc7f3076",
@@ -2552,6 +2564,7 @@
   "9a56d0ac-db44-4dc1-b960-2364557bf4c8",
   "9b211cc2-dcb2-4902-b84f-a5a2d5d0705f",
   "a8aa0921-38e1-4015-bb95-a08b090e218e",
+  "a99c17cf-656d-4f5c-a60f-35865a9999f5",
   "b7f12834-78d2-424d-bf83-0c942815fbf7",
   "de941de4-b0f2-4de8-a018-af667c67f33e",
   "df65b94a-2273-4e65-aead-fac409839e30",
@@ -2767,6 +2780,7 @@
   "https://weworkremotely.com/remote-jobs/affirm-analytics-engineer-ii-full-stack-revenue-analytics",
   "https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech",
   "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer",
+  "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
   "https://weworkremotely.com/remote-jobs/askable-software-engineer-ai-coding-tasks-contract",
   "https://weworkremotely.com/remote-jobs/bdf-experts-sap-berater-fi-co-m-w-d",
   "https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes",
@@ -2776,6 +2790,7 @@
   "https://weworkremotely.com/remote-jobs/carrot-lead-product-management",
   "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-cvp-oil-gas-industry",
   "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-cvp-utilities-energy-industry",
+  "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
   "https://weworkremotely.com/remote-jobs/clover-health-director-ai-enabled-fraud-prevention-investigations",
   "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
   "https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
@@ -2842,6 +2857,7 @@
   "https://weworkremotely.com/remote-jobs/toptal-senior-analytics-engineer-bi-lead-channel-insights-ix360",
   "https://weworkremotely.com/remote-jobs/toptal-senior-deployment-engineer-with-llm-and-gpu-infrastructure-experience",
   "https://weworkremotely.com/remote-jobs/twikey-senior-java-developer",
+  "https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines",
   "https://weworkremotely.com/remote-jobs/vertex-marketing-group-distribution-engineer",
   "https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
   "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
