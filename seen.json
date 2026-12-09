@@ -8,6 +8,7 @@
   "70783f5e-1264-4149-b165-bd3b72854da8",
   "78ee55e7-8b44-4ffc-a566-ab404eeac1ab",
   "84aa0489-b7e1-4670-bfa9-7a9654197cc3",
+  "8a9aaa64-fddd-4369-80f5-44f9bfd463ed",
   "8b535f0b-1c68-4982-95b0-91f9edb5945e",
   "913a6616-78c9-4ca3-8c92-67ddea8a80df",
   "91a5f0f1-b11f-412a-a816-ffc8b08a5617",
@@ -943,6 +944,7 @@
   "8404667",
   "8405596",
   "8405746",
+  "8405750",
   "8405752",
   "8406140",
   "8406660",
@@ -1008,7 +1010,12 @@
   "8461461",
   "8464591",
   "8464634",
-  "8465328"
+  "8465140",
+  "8465328",
+  "8467481",
+  "8467493",
+  "8469387",
+  "8469389"
  ],
  "greenhouse:cloudflare": [
   "5390243",
@@ -1665,6 +1672,7 @@
   "8430182",
   "8430515",
   "8430872",
+  "8431131",
   "8431866",
   "8433972",
   "8434655",
@@ -1684,7 +1692,12 @@
   "8447642",
   "8448304",
   "8448412",
-  "8457916"
+  "8456718",
+  "8456958",
+  "8457695",
+  "8457916",
+  "8462205",
+  "8462429"
  ],
  "greenhouse:anthropic": [
   "4017331008",
@@ -1951,6 +1964,7 @@
   "5389305008",
   "5389773008",
   "5390754008",
+  "5390765008",
   "5390770008",
   "5390778008",
   "5390787008",
@@ -2498,6 +2512,7 @@
   "5499347008",
   "5499471008",
   "5499504008",
+  "5499517008",
   "5499848008",
   "5499871008",
   "5499889008",
@@ -2557,7 +2572,8 @@
   "5505796008",
   "5505954008",
   "5505985008",
-  "5506000008"
+  "5506000008",
+  "5506332008"
  ],
  "greenhouse:scaleai": [
   "4282118005",
@@ -2747,7 +2763,8 @@
   "4760481005",
   "4761121005",
   "4761519005",
-  "4761821005"
+  "4761821005",
+  "4761957005"
  ],
  "ashby:linear": [
   "069c4628-88d7-4e4d-b393-c996fc7f3076",
@@ -3069,6 +3086,7 @@
   "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam",
   "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang",
   "https://weworkremotely.com/remote-jobs/carrot-lead-product-management",
+  "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer",
   "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-cvp-oil-gas-industry",
   "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-cvp-utilities-energy-industry",
   "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
@@ -3284,6 +3302,12 @@
   "https://news.ycombinator.com/item?id=50808083",
   "https://news.ycombinator.com/item?id=50812696",
   "https://news.ycombinator.com/item?id=50813488",
-  "https://news.ycombinator.com/item?id=50817850"
+  "https://news.ycombinator.com/item?id=50814157",
+  "https://news.ycombinator.com/item?id=50817850",
+  "https://news.ycombinator.com/item?id=50818380",
+  "https://news.ycombinator.com/item?id=50820279",
+  "https://news.ycombinator.com/item?id=50821599",
+  "https://news.ycombinator.com/item?id=50823862",
+  "https://news.ycombinator.com/item?id=50824515"
  ]
 }
