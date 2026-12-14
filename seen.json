@@ -1737,6 +1737,7 @@
   "8462205",
   "8462429",
   "8462535",
+  "8463701",
   "8465758",
   "8466331",
   "8466366",
@@ -1748,7 +1749,9 @@
   "8472062",
   "8472724",
   "8476086",
-  "8477140"
+  "8477140",
+  "8484221",
+  "8484222"
  ],
  "greenhouse:anthropic": [
   "4017331008",
@@ -2674,9 +2677,11 @@
   "5508322008",
   "5508491008",
   "5508496008",
+  "5508534008",
   "5508560008",
   "5508615008",
-  "5508906008"
+  "5508906008",
+  "5509434008"
  ],
  "greenhouse:scaleai": [
   "4282118005",
@@ -3187,6 +3192,7 @@
   "https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech",
   "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer",
   "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
+  "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory",
   "https://weworkremotely.com/remote-jobs/askable-software-engineer-ai-coding-tasks-contract",
   "https://weworkremotely.com/remote-jobs/bdf-experts-sap-berater-fi-co-m-w-d",
   "https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes",
@@ -3201,6 +3207,9 @@
   "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-cvp-oil-gas-industry",
   "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-cvp-utilities-energy-industry",
   "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
+  "https://weworkremotely.com/remote-jobs/chargepoint-plm-analyst",
+  "https://weworkremotely.com/remote-jobs/checkr-solutions-architect",
+  "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
   "https://weworkremotely.com/remote-jobs/clover-health-director-ai-enabled-fraud-prevention-investigations",
   "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
   "https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
@@ -3209,6 +3218,7 @@
   "https://weworkremotely.com/remote-jobs/current-freelance-marketo-email-engineer",
   "https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer",
   "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-connectivity",
+  "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections",
   "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer",
   "https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
   "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media",
@@ -3223,8 +3233,10 @@
   "https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
   "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
   "https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
+  "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops",
   "https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer",
   "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
+  "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8",
   "https://weworkremotely.com/remote-jobs/lemon-io-senior-vue-developer-1",
   "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native",
   "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler",
@@ -3453,6 +3465,7 @@
   "https://news.ycombinator.com/item?id=50861456",
   "https://news.ycombinator.com/item?id=50862074",
   "https://news.ycombinator.com/item?id=50865310",
-  "https://news.ycombinator.com/item?id=50868109"
+  "https://news.ycombinator.com/item?id=50868109",
+  "https://news.ycombinator.com/item?id=50880351"
  ]
 }
