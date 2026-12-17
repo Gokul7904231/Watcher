@@ -766,6 +766,7 @@
   "8325009",
   "8325019",
   "8325023",
+  "8325189",
   "8325807",
   "8326098",
   "8326105",
@@ -1083,11 +1084,13 @@
   "8484847",
   "8485422",
   "8485426",
+  "8486347",
   "8486680",
   "8486684",
   "8486948",
   "8486956",
-  "8488861"
+  "8488861",
+  "8496305"
  ],
  "greenhouse:cloudflare": [
   "5390243",
@@ -1815,12 +1818,15 @@
   "8487096",
   "8487231",
   "8487837",
+  "8487897",
   "8489170",
   "8491073",
   "8493747",
+  "8495039",
   "8495232",
   "8495498",
   "8496263",
+  "8496796",
   "8497989"
  ],
  "greenhouse:anthropic": [
@@ -2790,6 +2796,7 @@
   "5512234008",
   "5512426008",
   "5513054008",
+  "5513212008",
   "5513387008"
  ],
  "greenhouse:scaleai": [
@@ -2989,7 +2996,8 @@
   "4761957005",
   "4764248005",
   "4764342005",
-  "4764483005"
+  "4764483005",
+  "4765385005"
  ],
  "ashby:linear": [
   "069c4628-88d7-4e4d-b393-c996fc7f3076",
@@ -3315,6 +3323,7 @@
   "https://weworkremotely.com/remote-jobs/affirm-analytics-engineer-ii-full-stack-revenue-analytics",
   "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization",
   "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology",
+  "https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering",
   "https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech",
   "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer",
   "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
@@ -3338,6 +3347,7 @@
   "https://weworkremotely.com/remote-jobs/chargepoint-plm-analyst",
   "https://weworkremotely.com/remote-jobs/checkr-solutions-architect",
   "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
+  "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering",
   "https://weworkremotely.com/remote-jobs/clover-health-director-ai-enabled-fraud-prevention-investigations",
   "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
   "https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
