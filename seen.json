@@ -1112,6 +1112,7 @@
   "8496836",
   "8498667",
   "8498670",
+  "8498676",
   "8499408",
   "8499999",
   "8501360",
@@ -1880,7 +1881,8 @@
   "8502397",
   "8502417",
   "8506859",
-  "8506881"
+  "8506881",
+  "8510090"
  ],
  "greenhouse:anthropic": [
   "4017331008",
@@ -2563,6 +2565,7 @@
   "5471539008",
   "5471721008",
   "5471962008",
+  "5472099008",
   "5472201008",
   "5472677008",
   "5472952008",
@@ -2821,6 +2824,7 @@
   "5508071008",
   "5508116008",
   "5508322008",
+  "5508454008",
   "5508491008",
   "5508496008",
   "5508534008",
@@ -2888,8 +2892,11 @@
   "5515838008",
   "5515849008",
   "5515865008",
+  "5516268008",
+  "5517542008",
   "5517700008",
-  "5517744008"
+  "5517744008",
+  "5517985008"
  ],
  "greenhouse:scaleai": [
   "4282118005",
@@ -3089,7 +3096,8 @@
   "4764248005",
   "4764342005",
   "4764483005",
-  "4765385005"
+  "4765385005",
+  "4766564005"
  ],
  "ashby:linear": [
   "069c4628-88d7-4e4d-b393-c996fc7f3076",
@@ -3477,6 +3485,7 @@
   "https://weworkremotely.com/remote-jobs/crazy-maple-studio-screenwriter-reelshort-contractor",
   "https://weworkremotely.com/remote-jobs/current-freelance-marketo-email-engineer",
   "https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer",
+  "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts",
   "https://weworkremotely.com/remote-jobs/descript-software-engineer-product",
   "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
   "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-connectivity",
@@ -3546,6 +3555,9 @@
   "https://weworkremotely.com/remote-jobs/oportun-sr-data-analytics-engineer-r14153",
   "https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics",
   "https://weworkremotely.com/remote-jobs/path-consultant-data-analysis-and-technical-writing-hiv-hepatitis-sti-hhs",
+  "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online",
+  "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online",
+  "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-healthcare-information-technology-ctu-online",
   "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer",
   "https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager",
   "https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres",
@@ -3568,6 +3580,7 @@
   "https://weworkremotely.com/remote-jobs/ritual-growth-engineer",
   "https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer",
   "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer",
+  "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
   "https://weworkremotely.com/remote-jobs/rubrik-job-board-global-professional-services-partner-leader-professional-services",
   "https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead",
   "https://weworkremotely.com/remote-jobs/salesloft-senior-commercial-account-manager",
@@ -3604,6 +3617,7 @@
   "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india",
   "https://weworkremotely.com/remote-jobs/twikey-senior-java-developer",
   "https://weworkremotely.com/remote-jobs/twilio-architect",
+  "https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability",
   "https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines",
   "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans",
   "https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer",
@@ -3617,7 +3631,8 @@
   "https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead",
   "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool",
   "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
-  "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth"
+  "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
+  "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-employment-counsel"
  ],
  "feed:https://hnrss.org/whoishiring/jobs": [
   "https://news.ycombinator.com/item?id=50451710",
