@@ -973,6 +973,7 @@
   "8404131",
   "8404140",
   "8404144",
+  "8404665",
   "8404667",
   "8405596",
   "8405746",
@@ -1100,6 +1101,7 @@
   "8484847",
   "8485422",
   "8485426",
+  "8485428",
   "8485545",
   "8486347",
   "8486680",
@@ -1122,7 +1124,8 @@
   "8501550",
   "8502393",
   "8505825",
-  "8506653"
+  "8506653",
+  "8509491"
  ],
  "greenhouse:cloudflare": [
   "5390243",
@@ -2911,7 +2914,9 @@
   "5518016008",
   "5518018008",
   "5518026008",
-  "5518785008"
+  "5518785008",
+  "5519123008",
+  "5519125008"
  ],
  "greenhouse:scaleai": [
   "4282118005",
@@ -3455,6 +3460,7 @@
   "https://weworkremotely.com/remote-jobs/airbnb-senior-data-scientist-people-analytics-research",
   "https://weworkremotely.com/remote-jobs/airbnb-senior-manager-technical-brand-content",
   "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
+  "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-post-training",
   "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer",
   "https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring",
   "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
@@ -3489,6 +3495,7 @@
   "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering",
   "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem",
   "https://weworkremotely.com/remote-jobs/clover-health-director-ai-enabled-fraud-prevention-investigations",
+  "https://weworkremotely.com/remote-jobs/clover-health-engineering-manager",
   "https://weworkremotely.com/remote-jobs/cockroach-labs-member-of-technical-staff-storage",
   "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
   "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-sox-and-internal-controls",
@@ -3503,8 +3510,10 @@
   "https://weworkremotely.com/remote-jobs/current-freelance-marketo-email-engineer",
   "https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer",
   "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts",
+  "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-fed",
   "https://weworkremotely.com/remote-jobs/descript-software-engineer-product",
   "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
+  "https://weworkremotely.com/remote-jobs/doximity-sr-statistician-client-intelligence",
   "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-connectivity",
   "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections",
   "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer",
@@ -3565,6 +3574,7 @@
   "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel",
   "https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations",
   "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria",
+  "https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel",
   "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator",
   "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer",
   "https://weworkremotely.com/remote-jobs/oportun-senior-data-engineer-capital-markets-r13923",
